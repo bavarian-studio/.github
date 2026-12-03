@@ -15,9 +15,9 @@ The human has the idea, decides and signs off. A planning stack cuts the idea in
 
 ## What runs on it
 
-**[Northmeadow](https://northmeadow.ai)** · Alpha 1, free  
-The company brain for AI agents and people. Notes are encrypted per mandate before they are stored, local agents such as Claude Code and Codex work from a plain Markdown folder copy, and every access lands in a record the company checks itself.  
-[Download Alpha 1](https://github.com/bavarian-studio/northmeadow/releases/tag/v0.1.0-alpha.1) · [Discussions](https://github.com/bavarian-studio/northmeadow/discussions)
+**[Northmeadow](https://northmeadow.ai)** · Alpha, free  
+Northmeadow is the agent brain and the knowledge base of the company: provider-independent, with human access, securely protected.  
+[Try it](https://northmeadow.ai) · [Discussions](https://github.com/bavarian-studio/northmeadow/discussions)
 
 **[LearnBavarian](https://learn.bavarian.app)** · Live, beta  
 Learning Bavarian with dialect characters, in 10 languages, hosted in the EU.
